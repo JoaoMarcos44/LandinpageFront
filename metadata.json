@@ -1,0 +1,6 @@
+{
+  "name": "Technology Landing Page",
+  "description": "A premium, highly polished landing page featuring elegant typography, glassmorphism cards, interactive statistic tracking, and corporate partner listings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
