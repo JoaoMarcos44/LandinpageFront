@@ -21,11 +21,11 @@ The visual design, interactions, and imagery of this landing page were heavily i
 
 1. Install dependencies:
    ```bash
-   npm install
+   bun install
    ```
 2. Run the development server:
    ```bash
-   npm run dev
+   bun run dev
    ```
 
 ## Folder Structure
